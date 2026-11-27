@@ -1,0 +1,52 @@
+# Python y entornos locales
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.venv-*/
+.coverage
+htmlcov/
+
+# Credenciales y sus copias locales (conservar ejemplos sin valores reales)
+.env
+.env.*
+!.env.example
+apikey*.txt*
+api_key*.txt*
+secrets.toml*
+secrets.*.toml*
+!secrets.example.toml
+*.pem
+*.key
+*.p12
+*.pfx
+.aws/
+.agents/
+.codex/
+
+# Datos privados, exportaciones y respaldos: usar estas carpetas para datos reales
+data/private/
+data/exports/
+data/attachments/
+backups/
+*.log
+*.sqlite
+*.sqlite3
+*.db
+
+# Perfiles y resultados de simulacros locales en curso
+/config/election.errors_live.yaml
+/data/resultados_errores_vivo.csv
+/data/resultados_duplicados_vivo.csv
+/data/resultados_correctos_*.csv
+/data/plan_errores_vivo.csv
+/data/plan_duplicados_vivo.csv
+
+# Archivos del sistema/editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*~

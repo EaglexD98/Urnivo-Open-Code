@@ -1,0 +1,3 @@
+collector_id,nombre,usuario,activo
+V001,Recolector de prueba - Bloque 1,delegado_norte,true
+V002,Recolector de prueba - Bloque 2,delegado_centro,true

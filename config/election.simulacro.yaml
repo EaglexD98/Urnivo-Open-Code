@@ -1,0 +1,48 @@
+# Simulacro con Kobo: mismo formulario y enlaces de veedores que producción, pero
+# con aviso de datos ficticios y estado administrativo propio (ejemplo_simulacro_001).
+# Antes de la elección real: borrar en Kobo las respuestas de prueba y volver a
+# ELECTION_CONFIG = "config/election.production.yaml".
+election:
+  id: "ejemplo_simulacro_001"
+  name: "SIMULACRO - Conteo Preliminar - Alcaldía Ejemplo"
+  province: "Provincia Ejemplo"
+  canton: "Ejemplo"
+  office: "Alcalde/Alcaldesa"
+
+system:
+  mode: "SIMULATION"
+  data_source: "kobo"
+
+kobo:
+  enabled: true
+  server: "https://kf.kobotoolbox.org"
+  asset_uid: "TU_ASSET_UID"
+  api_token_env: "KOBO_API_TOKEN"
+  local_token_file: "apikey.txt"
+  timeout_seconds: 15
+  collector_fallback_field: ""
+  collector_key_field: "clave_veedor"
+  field_mapping: {}
+
+validation:
+  check_reference_register: false
+  require_photo: true
+  validate_totals: true
+  reject_negative_votes: true
+  check_collector_assignment: true
+  reject_unknown_jrv: true
+
+dashboard:
+  show_candidate_percentages: true
+  show_blank_votes: true
+  show_null_votes: true
+  show_global_consistency: true
+  refresh_seconds: 30
+
+data:
+  candidates: "data/candidatos.csv"
+  jrv: "data/juntas.csv"
+  collectors: "data/veedores.csv"
+  assignments: "data/asignaciones_veedores.csv"
+  submissions: "data/resultados_simulados.csv"
+  mock_photo: "data/mock_actas/acta_simulada.svg"

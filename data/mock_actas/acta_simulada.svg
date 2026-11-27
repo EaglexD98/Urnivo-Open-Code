@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1200" viewBox="0 0 900 1200">
+  <rect width="900" height="1200" fill="#f8fafc"/>
+  <rect x="45" y="45" width="810" height="1110" rx="12" fill="#fff" stroke="#1f2937" stroke-width="4"/>
+  <text x="450" y="120" text-anchor="middle" font-family="sans-serif" font-size="34" font-weight="bold">ACTA DE ESCRUTINIO SIMULADA</text>
+  <text x="450" y="165" text-anchor="middle" font-family="sans-serif" font-size="24">ALCALDE / ALCALDESA · EJEMPLO</text>
+  <rect x="120" y="220" width="660" height="110" fill="#fee2e2" stroke="#dc2626" stroke-width="3"/>
+  <text x="450" y="270" text-anchor="middle" font-family="sans-serif" font-size="30" font-weight="bold" fill="#b91c1c">DATOS FICTICIOS</text>
+  <text x="450" y="310" text-anchor="middle" font-family="sans-serif" font-size="24" fill="#b91c1c">NO ES UN DOCUMENTO OFICIAL DEL CNE</text>
+  <g font-family="sans-serif" font-size="25" fill="#111827">
+    <text x="120" y="410">JRV: EJM-RXX-JXXX-X</text><text x="120" y="465">Número de acta: ACT-XXXXX</text>
+    <text x="120" y="520">Número de control: CTRL-XXXXXX</text><text x="120" y="620">Candidatura A: ______ votos</text>
+    <text x="120" y="680">Candidatura B: ______ votos</text><text x="120" y="740">Candidatura C: ______ votos</text>
+    <text x="120" y="820">Blancos: ______</text><text x="120" y="880">Nulos: ______</text><text x="120" y="940">Total sufragantes: ______</text>
+  </g>
+  <line x1="120" y1="1040" x2="430" y2="1040" stroke="#111827" stroke-width="2"/>
+  <text x="275" y="1080" text-anchor="middle" font-family="sans-serif" font-size="20">Firma simulada</text>
+</svg>
+

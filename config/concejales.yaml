@@ -1,0 +1,7 @@
+# Proyección independiente: usa votos de alcalde, no actas de concejales.
+enabled: true
+seats: 5
+jurisdiction: "Ejemplo · Concejalías urbanas"
+source_label: "CNE Provincia Ejemplo: 5 concejalías urbanas y 0 rurales (distributivo 2019)"
+source_url: "https://example.org/fuente-oficial-de-puestos.pdf"
+current_election_confirmed: false

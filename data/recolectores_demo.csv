@@ -1,0 +1,5 @@
+collector_id,nombre,usuario,activo
+V001,Veedor Recinto Norte,delegado_norte,true
+V002,Veedor Recinto Centro,delegado_centro,true
+V003,Veedor Recinto Sur,delegado_sur,true
+V004,Veedor Recinto Rural,delegado_rural,true

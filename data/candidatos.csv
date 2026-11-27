@@ -1,0 +1,10 @@
+candidate_id,nombre,lista,orden,activo,color,foto,partido,numero_lista
+C01,Candidatura A,PA · Lista 7,1,true,#21734B,,Partido A,7
+C02,Candidatura B,PB · Lista 21,2,true,#3275B7,,Partido B,21
+C03,Candidatura C,MC · Lista 101,3,true,#C77A16,,Movimiento C,101
+C04,Candidatura D,PD · Lista 4,4,true,#8357A5,,Partido D,4
+C05,Candidatura E,ME · Lista 62,5,true,#21878A,,Movimiento E,62
+C06,Candidatura F,PF · Lista 1,6,true,#CE574B,,Partido F,1
+C07,Candidatura G,MG · Lista 61,7,true,#B64883,,Movimiento G,61
+C08,Candidatura H,PH · Lista 3,8,true,#986336,,Partido H,3
+C09,Candidatura I,AI · Lista 20-2,9,true,#586A85,,Alianza I,20-2

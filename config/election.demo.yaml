@@ -1,0 +1,42 @@
+election:
+  id: "ejemplo_alcaldia"
+  name: "Conteo Preliminar - Alcaldía Ejemplo"
+  province: "Provincia Ejemplo"
+  canton: "Ejemplo"
+  office: "Alcalde/Alcaldesa"
+
+system:
+  mode: "SIMULATION"
+  data_source: "csv"
+
+kobo:
+  enabled: false
+  server: "https://kf.kobotoolbox.org"
+  asset_uid: "TU_ASSET_UID"
+  api_token_env: "KOBO_API_TOKEN"
+  local_token_file: "apikey.txt"
+  timeout_seconds: 15
+  collector_fallback_field: ""
+  field_mapping: {}
+
+validation:
+  require_photo: true
+  validate_totals: true
+  reject_negative_votes: true
+  check_collector_assignment: true
+  reject_unknown_jrv: true
+
+dashboard:
+  show_candidate_percentages: true
+  show_blank_votes: true
+  show_null_votes: true
+  show_global_consistency: true
+  refresh_seconds: 30
+
+data:
+  candidates: "data/candidatos_demo.csv"
+  jrv: "data/juntas_demo.csv"
+  collectors: "data/recolectores_demo.csv"
+  assignments: "data/asignaciones_demo.csv"
+  submissions: "data/resultados_simulados.csv"
+  mock_photo: "data/mock_actas/acta_simulada.svg"

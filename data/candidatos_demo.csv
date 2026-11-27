@@ -1,0 +1,4 @@
+candidate_id,nombre,lista,orden,activo
+C01,Candidatura A,Lista XX,1,true
+C02,Candidatura B,Lista YY,2,true
+C03,Candidatura C,Lista ZZ,3,true
